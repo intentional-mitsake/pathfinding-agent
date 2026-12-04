@@ -1,5 +1,10 @@
 # Pathfinding Simulation – A* and Dijkstra
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-00A000?style=for-the-badge&logo=python&logoColor=white)
+![Perlin Noise](https://img.shields.io/badge/Perlin_Noise-Procedural_Generation-orange?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/Algorithms-A*_%26_Dijkstra-purple?style=for-the-badge)
+
 A grid-based pathfinding simulation built with **Python and Pygame**, demonstrating two popular search algorithms: **A* Search** and **Dijkstra's Algorithm**.
 
 The simulation generates a terrain-based environment using Perlin noise, allowing an agent to navigate between a starting point and a destination while avoiding obstacles and accounting for different terrain costs.
@@ -15,13 +20,6 @@ The simulation generates a terrain-based environment using Perlin noise, allowin
 - **Interactive Map Editing:** Change terrain types directly using mouse clicks.
 - **Multiple Map Modes:** Switch between procedurally generated terrain and a plain grid.
 - **Visual Pathfinding:** Watch the algorithms explore the grid and visualize the resulting path in real time.
-
-## Technologies Used
-
-- Python
-- Pygame
-- Perlin Noise
-- Priority Queue (`queue.PriorityQueue`)
 
 ## Installation
 
