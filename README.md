@@ -159,3 +159,7 @@ The objective of this project is to demonstrate how informed and uninformed sear
 By implementing A* and Dijkstra's Algorithm in the same simulation, the project provides an interactive way to understand their differences in exploration strategies, cost evaluation, and pathfinding behavior.
 
 It also demonstrates how terrain weights and procedural environment generation can influence the paths selected by search algorithms.
+
+---
+
+**Built with Python, Pygame, and Perlin Noise.**
